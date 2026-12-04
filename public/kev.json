@@ -2,11 +2,23 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.11.30",
-  "dateReleased": "2026-11-30T19:44:39.2733Z",
-  "totalInCatalog": 1810,
-  "fetchedAt": "2026-12-03T13:01:47.203Z",
+  "catalogVersion": "2026.12.04",
+  "dateReleased": "2026-12-04T18:49:17.5459Z",
+  "totalInCatalog": 1814,
+  "fetchedAt": "2026-12-04T19:30:47.118Z",
   "items": [
+    {
+      "id": "CVE-2026-87887",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "published": "2026-12-03",
+      "added": "2026-12-03",
+      "due": "2026-12-17",
+      "score": 7.5,
+      "severity": "HIGH",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-129243",
       "vendor": "OSGeo",
@@ -113,18 +125,6 @@
       "due": "2026-11-28",
       "score": 10,
       "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-133311",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Weak Authentication Vulnerability",
-      "published": "2026-11-19",
-      "added": "2026-11-25",
-      "due": "2026-12-09",
-      "score": 5.9,
-      "severity": "MEDIUM",
       "ransomware": false
     }
   ]
