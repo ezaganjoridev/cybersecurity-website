@@ -5,8 +5,20 @@
   "catalogVersion": "2026.12.04",
   "dateReleased": "2026-12-04T18:49:17.5459Z",
   "totalInCatalog": 1814,
-  "fetchedAt": "2026-12-04T19:30:47.118Z",
+  "fetchedAt": "2026-12-05T19:00:26.762Z",
   "items": [
+    {
+      "id": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "published": "2026-12-04",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -17,6 +29,30 @@
       "due": "2026-12-17",
       "score": 7.5,
       "severity": "HIGH",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "published": "2026-12-02",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "published": "2026-12-02",
+      "added": "2026-12-04",
+      "due": "2026-12-07",
+      "score": 9.3,
+      "severity": "CRITICAL",
       "ransomware": false
     },
     {
@@ -88,42 +124,6 @@
       "added": "2026-11-23",
       "due": "2026-11-26",
       "score": 9.3,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-133968",
-      "vendor": "Project MONAI",
-      "product": "MONAI Label",
-      "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-      "published": "2026-11-20",
-      "added": "2026-11-23",
-      "due": "2026-11-26",
-      "score": 9.8,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-133324",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-      "published": "2026-11-19",
-      "added": "2026-11-25",
-      "due": "2026-11-28",
-      "score": 5.3,
-      "severity": "MEDIUM",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-133323",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab OS Command Injection Vulnerability",
-      "published": "2026-11-19",
-      "added": "2026-11-25",
-      "due": "2026-11-28",
-      "score": 10,
       "severity": "CRITICAL",
       "ransomware": false
     }
