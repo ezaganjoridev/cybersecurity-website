@@ -2,11 +2,23 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.04",
-  "dateReleased": "2026-12-04T18:49:17.5459Z",
-  "totalInCatalog": 1814,
-  "fetchedAt": "2026-12-06T18:58:29.858Z",
+  "catalogVersion": "2026.12.07",
+  "dateReleased": "2026-12-07T17:52:49.0146Z",
+  "totalInCatalog": 1815,
+  "fetchedAt": "2026-12-08T00:12:28.828Z",
   "items": [
+    {
+      "id": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "published": "2026-12-07",
+      "added": "2026-12-07",
+      "due": "2026-12-10",
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-139934",
       "vendor": "Microsoft",
@@ -112,18 +124,6 @@
       "added": "2026-11-25",
       "due": "2026-11-28",
       "score": 9.8,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-134624",
-      "vendor": "N-able",
-      "product": "MailAssure",
-      "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "published": "2026-11-22",
-      "added": "2026-11-23",
-      "due": "2026-11-26",
-      "score": 9.3,
       "severity": "CRITICAL",
       "ransomware": false
     }
