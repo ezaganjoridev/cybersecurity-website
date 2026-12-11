@@ -2,11 +2,35 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.09",
-  "dateReleased": "2026-12-09T20:16:27.4496Z",
-  "totalInCatalog": 1821,
-  "fetchedAt": "2026-12-10T01:12:04.056Z",
+  "catalogVersion": "2026.12.10",
+  "dateReleased": "2026-12-10T20:48:33.5411Z",
+  "totalInCatalog": 1825,
+  "fetchedAt": "2026-12-11T03:59:47.230Z",
   "items": [
+    {
+      "id": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "published": "2026-12-10",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "score": 8.1,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "published": "2026-12-09",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-145717",
       "vendor": "F5",
@@ -44,6 +68,18 @@
       "ransomware": false
     },
     {
+      "id": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "published": "2026-12-09",
+      "added": "2026-12-10",
+      "due": "2026-12-24",
+      "score": 8.3,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
       "id": "CVE-2026-142748",
       "vendor": "Microsoft",
       "product": ".NET Framework",
@@ -53,7 +89,7 @@
       "due": "2026-12-12",
       "score": 9.8,
       "severity": "CRITICAL",
-      "ransomware": false
+      "ransomware": true
     },
     {
       "id": "CVE-2026-145693",
@@ -88,42 +124,6 @@
       "added": "2026-12-03",
       "due": "2026-12-17",
       "score": 7.5,
-      "severity": "HIGH",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "published": "2026-12-02",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
-      "score": 9.3,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "published": "2026-12-02",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
-      "score": 9.3,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-129243",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "published": "2026-11-30",
-      "added": "2026-11-27",
-      "due": "2026-11-30",
-      "score": 8.8,
       "severity": "HIGH",
       "ransomware": false
     }
