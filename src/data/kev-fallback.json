@@ -2,10 +2,10 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.10",
-  "dateReleased": "2026-12-10T20:48:33.5411Z",
-  "totalInCatalog": 1825,
-  "fetchedAt": "2026-12-11T03:59:47.230Z",
+  "catalogVersion": "2026.12.11",
+  "dateReleased": "2026-12-11T20:18:40.5654Z",
+  "totalInCatalog": 1826,
+  "fetchedAt": "2026-12-12T03:52:28.240Z",
   "items": [
     {
       "id": "CVE-2026-105519",
