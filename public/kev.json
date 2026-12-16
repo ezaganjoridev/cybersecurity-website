@@ -2,10 +2,10 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.11",
-  "dateReleased": "2026-12-11T20:18:40.5654Z",
-  "totalInCatalog": 1826,
-  "fetchedAt": "2026-12-15T08:07:55.081Z",
+  "catalogVersion": "2026.12.15",
+  "dateReleased": "2026-12-15T17:48:53.3599Z",
+  "totalInCatalog": 1828,
+  "fetchedAt": "2026-12-16T04:53:57.189Z",
   "items": [
     {
       "id": "CVE-2026-105519",
@@ -104,6 +104,18 @@
       "ransomware": false
     },
     {
+      "id": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "published": "2026-12-07",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
       "id": "CVE-2026-139934",
       "vendor": "Microsoft",
       "product": "Azure API Management (APIM)",
@@ -113,18 +125,6 @@
       "due": "2026-12-07",
       "score": 9.8,
       "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "published": "2026-12-03",
-      "added": "2026-12-03",
-      "due": "2026-12-17",
-      "score": 7.5,
-      "severity": "HIGH",
       "ransomware": false
     }
   ]
