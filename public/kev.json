@@ -2,11 +2,23 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.15",
-  "dateReleased": "2026-12-15T17:48:53.3599Z",
-  "totalInCatalog": 1828,
-  "fetchedAt": "2026-12-16T04:53:57.189Z",
+  "catalogVersion": "2026.12.16",
+  "dateReleased": "2026-12-16T17:50:52.8355Z",
+  "totalInCatalog": 1849,
+  "fetchedAt": "2026-12-16T20:06:16.867Z",
   "items": [
+    {
+      "id": "CVE-2026-131524",
+      "vendor": "Cisco",
+      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "published": "2026-12-16",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "score": 10,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-105519",
       "vendor": "Microsoft",
@@ -56,6 +68,18 @@
       "ransomware": false
     },
     {
+      "id": "CVE-2026-142383",
+      "vendor": "Fortinet",
+      "product": "FortiWeb",
+      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+      "published": "2026-12-09",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
       "id": "CVE-2026-131530",
       "vendor": "Cisco",
       "product": "Secure Email Gateway",
@@ -100,30 +124,6 @@
       "added": "2026-12-07",
       "due": "2026-12-10",
       "score": 9.3,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "published": "2026-12-07",
-      "added": "2026-12-15",
-      "due": "2026-12-18",
-      "score": 9.8,
-      "severity": "CRITICAL",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-139934",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-      "published": "2026-12-04",
-      "added": "2026-12-04",
-      "due": "2026-12-07",
-      "score": 9.8,
       "severity": "CRITICAL",
       "ransomware": false
     }
