@@ -3,9 +3,9 @@
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
   "catalogVersion": "2026.12.16",
-  "dateReleased": "2026-12-16T17:50:52.8355Z",
-  "totalInCatalog": 1849,
-  "fetchedAt": "2026-12-16T20:06:16.867Z",
+  "dateReleased": "2026-12-16T20:17:57.528Z",
+  "totalInCatalog": 1850,
+  "fetchedAt": "2026-12-17T17:00:36.030Z",
   "items": [
     {
       "id": "CVE-2026-131524",
@@ -104,6 +104,18 @@
       "ransomware": false
     },
     {
+      "id": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "published": "2026-12-08",
+      "added": "2026-12-16",
+      "due": "2026-12-19",
+      "score": 7.5,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
       "id": "CVE-2026-142748",
       "vendor": "Microsoft",
       "product": ".NET Framework",
@@ -114,18 +126,6 @@
       "score": 9.8,
       "severity": "CRITICAL",
       "ransomware": true
-    },
-    {
-      "id": "CVE-2026-145693",
-      "vendor": "Microsoft",
-      "product": "Exchange Server",
-      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-      "published": "2026-12-07",
-      "added": "2026-12-07",
-      "due": "2026-12-10",
-      "score": 9.3,
-      "severity": "CRITICAL",
-      "ransomware": false
     }
   ]
 }
