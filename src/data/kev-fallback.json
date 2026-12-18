@@ -2,11 +2,47 @@
   "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
-  "catalogVersion": "2026.12.16",
-  "dateReleased": "2026-12-16T20:17:57.528Z",
-  "totalInCatalog": 1850,
-  "fetchedAt": "2026-12-17T17:00:36.030Z",
+  "catalogVersion": "2026.12.17",
+  "dateReleased": "2026-12-17T20:04:47.4534Z",
+  "totalInCatalog": 1853,
+  "fetchedAt": "2026-12-18T16:33:36.129Z",
   "items": [
+    {
+      "id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "published": "2026-12-17",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "score": 5.3,
+      "severity": "MEDIUM",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "published": "2026-12-17",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "score": 9.5,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "published": "2026-12-16",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-131524",
       "vendor": "Cisco",
@@ -90,42 +126,6 @@
       "score": 6.5,
       "severity": "MEDIUM",
       "ransomware": false
-    },
-    {
-      "id": "CVE-2026-0342",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "published": "2026-12-09",
-      "added": "2026-12-10",
-      "due": "2026-12-24",
-      "score": 8.3,
-      "severity": "HIGH",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-145705",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "published": "2026-12-08",
-      "added": "2026-12-16",
-      "due": "2026-12-19",
-      "score": 7.5,
-      "severity": "HIGH",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-142748",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "name": "Microsoft .NET Framework Code Injection Vulnerability",
-      "published": "2026-12-08",
-      "added": "2026-12-09",
-      "due": "2026-12-12",
-      "score": 9.8,
-      "severity": "CRITICAL",
-      "ransomware": true
     }
   ]
 }
