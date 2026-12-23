@@ -3,10 +3,22 @@
   "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
   "ordering": "disclosure",
   "catalogVersion": "2026.12.22",
-  "dateReleased": "2026-12-22T15:13:22.7987Z",
-  "totalInCatalog": 1861,
-  "fetchedAt": "2026-12-22T17:47:28.652Z",
+  "dateReleased": "2026-12-22T17:44:22.387Z",
+  "totalInCatalog": 1863,
+  "fetchedAt": "2026-12-23T17:40:17.653Z",
   "items": [
+    {
+      "id": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "published": "2026-12-21",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "score": 7,
+      "severity": "HIGH",
+      "ransomware": false
+    },
     {
       "id": "CVE-2026-155117",
       "vendor": "Mitel",
@@ -113,18 +125,6 @@
       "due": "2026-12-20",
       "score": 5.3,
       "severity": "MEDIUM",
-      "ransomware": false
-    },
-    {
-      "id": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Backup OS Command Injection Vulnerability",
-      "published": "2026-12-17",
-      "added": "2026-12-18",
-      "due": "2027-01-01",
-      "score": 8.8,
-      "severity": "HIGH",
       "ransomware": false
     }
   ]
