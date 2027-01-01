@@ -1,0 +1,131 @@
+{
+  "source": "CISA Known Exploited Vulnerabilities Catalog, dated via NVD",
+  "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "ordering": "disclosure",
+  "catalogVersion": "2026.12.31",
+  "dateReleased": "2026-12-31T16:00:17.7836Z",
+  "totalInCatalog": 1883,
+  "fetchedAt": "2027-01-01T18:39:25.277Z",
+  "items": [
+    {
+      "id": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "published": "2027-01-01",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "published": "2026-12-29",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "score": 9.2,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "published": "2026-12-29",
+      "added": "2026-12-30",
+      "due": "2027-01-13",
+      "score": 5.9,
+      "severity": "MEDIUM",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "published": "2026-12-29",
+      "added": "2026-12-30",
+      "due": "2027-01-13",
+      "score": 7.1,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "published": "2026-12-28",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "score": 9.8,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "published": "2026-12-28",
+      "added": "2026-12-31",
+      "due": "2027-01-03",
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "published": "2026-12-23",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "score": 8.9,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "published": "2026-12-23",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "score": 8.7,
+      "severity": "HIGH",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "published": "2026-12-23",
+      "added": "2026-12-28",
+      "due": "2026-12-31",
+      "score": 9.3,
+      "severity": "CRITICAL",
+      "ransomware": false
+    },
+    {
+      "id": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "published": "2026-12-21",
+      "added": "2026-12-23",
+      "due": "2026-12-26",
+      "score": 7.7,
+      "severity": "HIGH",
+      "ransomware": false
+    }
+  ]
+}
